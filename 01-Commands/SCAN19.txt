@@ -1,0 +1,10 @@
+Scan 19: TCP Xmas Scan
+
+Target IP: 192.168.149.134
+
+Command:
+nmap -sX -T4 --top-ports 100 192.168.149.134
+
+Objective:
+To examine TCP port responses using
+FIN, PSH and URG flags.

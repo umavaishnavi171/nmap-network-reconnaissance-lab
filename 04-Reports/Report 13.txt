@@ -1,0 +1,30 @@
+NMAP SCAN REPORT - SCAN 13
+
+Project: Project-01-Nmap
+Scan Type: Intense Scan
+Target IP: 192.168.149.134
+Target OS: Windows Server 2012
+
+Objective:
+To identify open ports, running services,
+service versions, and operating system details
+of the target machine.
+
+Command Used:
+nmap -T4 -A -v 192.168.149.134
+
+Findings:
+Port: 5985/tcp
+State: Open
+Service: HTTP
+Product: Microsoft HTTPAPI httpd 2.0
+
+Conclusion:
+The scan identified port 5985 as open.
+This port is commonly associated with
+Windows Remote Management (WinRM).
+
+The scan successfully identified an
+active service on the target system.
+
+Status: Completed

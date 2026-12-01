@@ -1,0 +1,31 @@
+NMAP SCAN REPORT - SCAN 23
+
+Project: Project-01-Nmap
+Scan Type: Operating System Detection
+
+Target IP: 192.168.149.134
+
+Objective:
+To identify the operating system
+of the target machine.
+
+Command:
+nmap -O -T4 192.168.149.134
+
+Findings:
+Host Status: Up
+Open TCP Ports: 8
+OS Detection: Unreliable
+Exact OS Match: Not Found
+
+Observation:
+Nmap displayed a warning because it
+could not find at least one open and
+one closed TCP port.
+
+Conclusion:
+The target was reachable, but Nmap
+could not reliably determine its
+operating system.
+
+Status: Completed

@@ -1,0 +1,7 @@
+Scan 12 – TCP Connect Scan
+
+Objective: Identify open TCP ports on Windows Server 2012.
+
+Command 1 – TCP Connect Scan
+
+nmap -sT 192.168.149.134

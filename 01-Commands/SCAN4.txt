@@ -1,0 +1,11 @@
+SCAN 4: SERVICE AND VERSION DETECTION
+
+Command:
+nmap -sV 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To identify services and their software
+versions running on open ports.

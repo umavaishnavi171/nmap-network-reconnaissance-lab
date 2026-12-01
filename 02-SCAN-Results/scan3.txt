@@ -1,0 +1,12 @@
+# Nmap 7.99 scan initiated Mon Nov 30 21:30:13 2026 as: nmap -sT -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan3.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0010s latency).
+Not shown: 995 closed tcp ports (conn-refused)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+903/tcp  open  iss-console-mgr
+2179/tcp open  vmrdp
+3306/tcp open  mysql
+
+# Nmap done at Mon Nov 30 21:30:14 2026 -- 1 IP address (1 host up) scanned in 0.74 seconds

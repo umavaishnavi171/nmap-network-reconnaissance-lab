@@ -1,0 +1,32 @@
+NMAP SCAN REPORT - SCAN 14
+
+Project: Project-01-Nmap
+Scan Type: UDP Port Scan
+Target IP: 192.168.149.134
+
+Objective:
+To identify UDP ports that may be open
+or filtered on the target machine.
+
+Command:
+nmap -sU --top-ports 20 -T4 -v 192.168.149.134
+
+Findings:
+The scan reported the following ports:
+
+53, 67, 68, 69, 113, 135, 137, 138,
+139, 161, 162, 445, 505, 514, 526,
+31, 143, 4, 1900, 4500, 49152
+
+Port State:
+open|filtered
+
+Conclusion:
+Nmap reported these UDP ports as
+open|filtered.
+
+This means Nmap could not determine
+whether the ports are open or blocked
+by a firewall.
+
+Status: Completed

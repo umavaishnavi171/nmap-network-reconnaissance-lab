@@ -1,0 +1,10 @@
+Scan 24: Traceroute Scan
+
+Target IP: 192.168.149.134
+
+Command:
+nmap -sn --traceroute 192.168.149.134
+
+Objective:
+To identify the network path between
+the scanning machine and target server

@@ -1,0 +1,58 @@
+NMAP PROJECT – LEARNING OUTCOMES
+
+1. Introduction
+
+This project helped develop practical knowledge of network reconnaissance and security scanning using Nmap.
+
+2. Skills Learned
+
+After completing 24 Nmap practicals, the following concepts were practiced:
+
+- Understanding Nmap and its purpose.
+- Performing host discovery.
+- Identifying open, closed, and filtered ports.
+- Performing TCP and UDP scanning.
+- Detecting running services.
+- Identifying service versions.
+- Attempting operating system detection.
+- Understanding traceroute and network hops.
+- Using Nmap Scripting Engine (NSE).
+- Understanding scan results.
+- Saving scan outputs and documenting findings.
+- Using Nmap GUI (Zenmap).
+
+3. Practical Experience
+
+Completed 24 Nmap scanning practicals with:
+
+- Individual command files.
+- Saved scan results.
+- Practical screenshots.
+- Individual scan reports.
+
+4. Knowledge Gained
+
+Developed a better understanding of:
+
+- Network communication.
+- IP addresses and ports.
+- Network services.
+- Basic network reconnaissance.
+- Security assessment workflows.
+- Technical documentation.
+
+5. Future Improvements
+
+- Practice advanced Nmap scripts.
+- Learn vulnerability assessment methodologies.
+- Improve network traffic analysis using Wireshark.
+- Practice in authorized cybersecurity lab environments.
+- Develop additional cybersecurity projects.
+
+6. Final Conclusion
+
+Completing this project provided a foundation in network reconnaissance and practical use of Nmap.
+
+The knowledge gained will support further learning in network security and ethical hacking.
+
+Project Status: 24 Practical Scans Completed.

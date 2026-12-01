@@ -1,0 +1,10 @@
+SCAN 2: TCP SYN SCAN
+
+Command:
+nmap -sS 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To identify open TCP ports using a TCP SYN scan.

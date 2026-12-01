@@ -1,0 +1,9 @@
+Scan 11 – Network Host Discovery
+
+Tool: Nmap
+
+Target Network: 192.168.149.0/24
+
+Command 1 – Network Discovery
+
+nmap -sn 192.168.149.0/24

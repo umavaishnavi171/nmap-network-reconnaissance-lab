@@ -1,0 +1,27 @@
+NMAP SCAN REPORT - SCAN 18
+
+Project: Project-01-Nmap
+Scan Type: TCP NULL Scan
+Target IP: 192.168.149.134
+
+Objective:
+To examine TCP port responses using
+packets with no TCP flags set.
+
+Findings:
+Host Status: Up
+Open|Filtered Ports: 100
+Scanned Ports: 100
+
+Observation:
+All 100 scanned TCP ports were
+reported as open|filtered.
+No response was received from
+the target for these probes.
+
+Conclusion:
+Nmap could not determine whether
+the ports were open or filtered.
+Firewall filtering may affect the results.
+
+Status: Completed

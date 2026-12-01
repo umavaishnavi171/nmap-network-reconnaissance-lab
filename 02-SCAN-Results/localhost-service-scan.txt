@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Mon Nov 30 19:21:47 2026 as: nmap -sV -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\localhost-service-scan.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00032s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE         VERSION
+135/tcp  open  msrpc           Microsoft Windows RPC
+445/tcp  open  microsoft-ds?
+903/tcp  open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+2179/tcp open  vmrdp?
+3306/tcp open  mysql           MySQL 8.0.46
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 19:22:09 2026 -- 1 IP address (1 host up) scanned in 22.31 seconds

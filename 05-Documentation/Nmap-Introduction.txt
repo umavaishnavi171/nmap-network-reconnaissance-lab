@@ -1,0 +1,49 @@
+INTRODUCTION TO NMAP
+
+1. What is Nmap?
+
+Nmap stands for Network Mapper. It is a free and open-source tool used for network discovery and security auditing.
+
+It helps cybersecurity professionals understand what devices are connected to a network, which ports are open, and what services are running.
+
+2. Why is Nmap Used?
+
+Nmap is commonly used for:
+
+- Discovering active hosts on a network.
+- Identifying open and closed ports.
+- Detecting running services.
+- Identifying service versions.
+- Operating system detection.
+- Network mapping and traceroute.
+- Basic security assessment.
+
+3. Important Nmap Concepts
+
+Host: A device connected to a network.
+
+IP Address: A unique network address used to identify a device.
+
+Port: A communication endpoint used by applications and services.
+
+Open Port: A port accepting connections.
+
+Closed Port: A port that is reachable but has no application listening.
+
+Filtered Port: Nmap cannot determine whether the port is open or closed because packet filtering prevents a clear response.
+
+Service Detection: Identifying services running on open ports.
+
+4. Nmap Applications in Cybersecurity
+
+- Network reconnaissance.
+- Vulnerability assessment support.
+- Network inventory.
+- Service identification.
+- Security auditing.
+
+5. Conclusion
+
+Nmap is an important tool for cybersecurity professionals. Learning Nmap helps develop practical knowledge of network discovery, port scanning, service detection, and network security assessment.
+
+All scanning activities in this project should be performed only on systems and networks where permission has been granted.

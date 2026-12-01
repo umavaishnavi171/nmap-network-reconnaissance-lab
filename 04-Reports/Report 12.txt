@@ -1,0 +1,24 @@
+Scan 12 – TCP Connect Scan Report
+
+Tool: Nmap 7.99
+
+Target: 192.168.149.134
+
+Scan Type: TCP Connect Scan
+
+Objective: Identify open, closed and filtered TCP ports.
+
+Command: "nmap -sT 192.168.149.134"
+
+Findings:
+
+- Host is up.
+- 5357/tcp is open.
+- Service identified as wsdapi.
+- 999 TCP ports are filtered.
+
+Conclusion:
+
+The TCP Connect scan successfully identified an open TCP port on the Windows Server 2012 target. Port 5357 was identified with the service label wsdapi. The remaining 999 scanned TCP ports were reported as filtered.
+
+Further service enumeration is required to identify the running service more accurately.

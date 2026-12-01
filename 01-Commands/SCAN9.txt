@@ -1,0 +1,17 @@
+SCAN 9: UDP SCANNING
+
+Command:
+nmap -sU --top-ports 20 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Protocol:
+UDP (User Datagram Protocol)
+
+Purpose:
+To identify UDP ports and their states
+on my own computer.
+
+Ports Scanned:
+20 commonly used UDP ports

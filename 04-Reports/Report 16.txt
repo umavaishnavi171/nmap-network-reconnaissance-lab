@@ -1,0 +1,26 @@
+NMAP SCAN REPORT - SCAN 16
+
+Project: Project-01-Nmap
+Scan Type: TCP Connect Scan
+Target IP: 192.168.149.134
+
+Objective:
+To identify open TCP ports using a full TCP connection.
+
+Findings:
+Host Status: Up
+Open Ports: 0
+Filtered Ports: 100
+
+Observation:
+The target machine was reachable.
+Nmap did not identify any open ports
+among the 100 scanned TCP ports.
+All 100 ports were reported as filtered.
+
+Conclusion:
+The target machine is active, but
+firewall filtering may be preventing
+Nmap from determining the port states.
+
+Status: Completed

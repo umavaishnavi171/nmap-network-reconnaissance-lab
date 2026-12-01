@@ -1,0 +1,10 @@
+Scan 18: TCP NULL Scan
+
+Target IP: 192.168.149.134
+
+Command:
+nmap -sN -T4 --top-ports 100 192.168.149.134
+
+Objective:
+To examine TCP port responses using packets
+with no TCP flags set.

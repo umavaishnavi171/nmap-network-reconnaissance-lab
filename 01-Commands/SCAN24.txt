@@ -1,0 +1,7 @@
+SCAN 25 – NSE SCRIPT SCANNING
+
+Command:
+nmap -sC -sV 192.168.149.134
+
+Purpose:
+To run default Nmap scripts and detect service versions on the target host.

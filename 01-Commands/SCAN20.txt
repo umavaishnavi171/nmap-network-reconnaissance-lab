@@ -1,0 +1,11 @@
+Scan 20: Specific Port Service Detection
+
+Target IP: 192.168.149.134
+Target Port: 5985
+
+Command:
+nmap -sV -p 5985 -T4 192.168.149.134
+
+Objective:
+To identify the service and version
+running on TCP port 5985.

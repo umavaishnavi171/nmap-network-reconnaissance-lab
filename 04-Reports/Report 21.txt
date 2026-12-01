@@ -1,0 +1,45 @@
+NMAP SCAN REPORT - SCAN 21
+
+Project: Project-01-Nmap
+Scan Type: HTTP Header Detection
+
+Target IP: 192.168.149.134
+Target Port: 5985/tcp
+
+Objective:
+To retrieve HTTP response headers
+and identify information about the
+target web service.
+
+Command:
+nmap -sV -p 5985 --script http-headers 192.168.149.134
+
+Findings:
+
+Port: 5985/tcp
+State: Open
+Service: WSMAN
+
+HTTP Response Headers:
+
+Content-Type: text/html
+Server: Microsoft
+Date: Tuesday (as displayed in output)
+Connection: close
+Content-Length: 315
+
+Request Method: GET
+HTTP Response: Received
+
+Observation:
+The HTTP header script successfully
+retrieved response headers from the
+Microsoft service running on port 5985.
+
+Conclusion:
+The scan confirmed that port 5985
+is open and responding to HTTP requests.
+The response headers provided information
+about the server and returned content.
+
+Status: Completed

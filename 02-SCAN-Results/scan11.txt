@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Tue Dec  1 20:02:32 2026 as: nmap -sn -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan11.txt 192.168.149.0/24
+Nmap scan report for 192.168.149.134 (192.168.149.134)
+Host is up (0.0020s latency).
+MAC Address: 00:0C:29:05:3E:74 (VMware)
+Nmap scan report for 192.168.149.254 (192.168.149.254)
+Host is up (0.00030s latency).
+MAC Address: 00:50:56:F7:66:1E (VMware)
+Nmap scan report for 192.168.149.1 (192.168.149.1)
+Host is up.
+# Nmap done at Tue Dec  1 20:02:37 2026 -- 256 IP addresses (3 hosts up) scanned in 5.28 seconds

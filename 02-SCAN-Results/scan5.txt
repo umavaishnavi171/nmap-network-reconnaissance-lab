@@ -1,0 +1,18 @@
+# Nmap 7.99 scan initiated Mon Nov 30 21:49:49 2026 as: nmap -O -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan5.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.0011s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+903/tcp  open  iss-console-mgr
+2179/tcp open  vmrdp
+3306/tcp open  mysql
+Device type: general purpose
+Running: Microsoft Windows 11
+OS CPE: cpe:/o:microsoft:windows_11
+OS details: Microsoft Windows 11 24H2 - 25H2
+Network Distance: 0 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 21:49:53 2026 -- 1 IP address (1 host up) scanned in 3.80 seconds

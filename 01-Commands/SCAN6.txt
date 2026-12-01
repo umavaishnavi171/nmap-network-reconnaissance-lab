@@ -1,0 +1,15 @@
+SCAN 6: SPECIFIC PORT SCANNING
+
+Command:
+nmap -p 80,443 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Ports Scanned:
+80 (HTTP)
+443 (HTTPS)
+
+Purpose:
+To scan specific TCP ports on my own computer
+and identify their current states.

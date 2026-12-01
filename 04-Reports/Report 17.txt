@@ -1,0 +1,25 @@
+NMAP SCAN REPORT - SCAN 17
+
+Project: Project-01-Nmap
+Scan Type: TCP FIN Scan
+Target IP: 192.168.149.134
+
+Objective:
+To examine TCP port responses using FIN packets.
+
+Findings:
+Host Status: Up
+Open|Filtered Ports: 100
+Scanned Ports: 100
+
+Observation:
+All 100 scanned ports were reported
+as open|filtered.
+
+Conclusion:
+Nmap could not determine whether
+the ports were open or filtered.
+This may happen when the target does
+not respond to FIN probes.
+
+Status: Completed

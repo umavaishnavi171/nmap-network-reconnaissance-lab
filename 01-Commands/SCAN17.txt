@@ -1,0 +1,9 @@
+Scan 17: TCP FIN Scan
+
+Target IP: 192.168.149.134
+
+Command:
+nmap -sF -T4 --top-ports 100 192.168.149.134
+
+Objective:
+To examine TCP ports using FIN packets.

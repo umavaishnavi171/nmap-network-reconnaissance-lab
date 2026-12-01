@@ -1,0 +1,63 @@
+NMAP COMMANDS EXPLANATION
+
+1. Basic Nmap Syntax
+
+nmap [Scan Type] [Options] [Target IP]
+
+2. Important Commands Used in Our Practicals
+
+Service Version Detection
+
+Command:
+nmap -sV TARGET_IP
+
+Purpose:
+Identifies services and their version information.
+
+Default NSE Script Scan
+
+Command:
+nmap -sC TARGET_IP
+
+Purpose:
+Runs Nmap's default scripting engine scripts.
+
+Combined Script and Version Detection
+
+Command:
+nmap -sC -sV TARGET_IP
+
+Purpose:
+Runs default scripts and detects service versions.
+
+Operating System Detection
+
+Command:
+nmap -O TARGET_IP
+
+Purpose:
+Attempts to identify the target operating system.
+
+Traceroute
+
+Command:
+nmap --traceroute TARGET_IP
+
+Purpose:
+Shows the network path taken to reach the target.
+
+3. Understanding Scan Results
+
+- OPEN: A service is accepting connections.
+- CLOSED: No application is listening on the port.
+- FILTERED: A firewall or packet filter prevents a clear response.
+- HOST UP: The target responds as reachable.
+- SERVICE: Identifies the application associated with a port.
+
+4. Important Note
+
+Nmap commands should only be executed against authorized systems and networks.
+
+5. Conclusion
+
+Understanding Nmap commands helps cybersecurity professionals perform network discovery, identify services, and analyze network security.

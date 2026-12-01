@@ -1,0 +1,11 @@
+SCAN 3: TCP CONNECT SCAN
+
+Command:
+nmap -sT 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To identify open TCP ports by completing
+the TCP three-way handshake.

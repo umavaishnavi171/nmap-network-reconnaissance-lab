@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Mon Nov 30 22:17:53 2026 as: nmap -p 80,443 -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan6.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00088s latency).
+
+PORT    STATE  SERVICE
+80/tcp  closed http
+443/tcp closed https
+
+# Nmap done at Mon Nov 30 22:17:53 2026 -- 1 IP address (1 host up) scanned in 0.61 seconds

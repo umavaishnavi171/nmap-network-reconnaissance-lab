@@ -1,0 +1,14 @@
+SCAN 7: ALL TCP PORTS SCANNING
+
+Command:
+nmap -p- 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To scan all TCP ports from 1 to 65535
+on my own computer.
+
+Scanning Technique:
+All TCP Ports Scanning

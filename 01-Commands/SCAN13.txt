@@ -1,0 +1,10 @@
+Scan 13: Intense Scan
+
+Target IP: 192.168.149.134
+Target: Windows Server 2012
+
+Command:
+nmap -T4 -A -v 192.168.149.134
+
+Purpose:
+To perform an intense scan and identify open ports, services, service versions, and operating system information.

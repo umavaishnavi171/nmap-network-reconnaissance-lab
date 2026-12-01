@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Tue Dec  1 21:09:16 2026 as: nmap -sS -T4 -v -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan15.txt 192.168.149.134
+Nmap scan report for 192.168.149.134 (192.168.149.134)
+Host is up (0.0013s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+5985/tcp open  wsman
+MAC Address: 00:0C:29:05:3E:74 (VMware)
+
+Read data files from: C:\Program Files (x86)\Nmap
+# Nmap done at Tue Dec  1 21:09:27 2026 -- 1 IP address (1 host up) scanned in 10.32 seconds

@@ -1,0 +1,11 @@
+Scan 22: HTTP Header Detection
+
+Target IP: 192.168.149.134
+Target Port: 5985
+
+Command:
+nmap -sV -p 5985 --script http-headers 192.168.149.134
+
+Objective:
+To retrieve HTTP response headers
+and identify server information.

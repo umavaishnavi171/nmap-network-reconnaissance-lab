@@ -1,0 +1,40 @@
+Nmap Network Reconnaissance Lab
+
+Security Assessment Report
+
+Project: Project 01 - Nmap Network Reconnaissance Lab
+Tool: Nmap 7.99
+Operating System: Windows 11
+Scan Target: 127.0.0.1 (Localhost)
+
+1. Objective
+
+The objective of this project was to learn network reconnaissance and identify open TCP ports and running services on my own computer using Nmap.
+
+2. Commands Used
+
+- "nmap --version"
+- "ipconfig"
+- "nmap -sV 127.0.0.1"
+
+3. Findings
+
+- Nmap installation and version were verified.
+- Local network configuration was checked.
+- A service detection scan was performed against localhost.
+- The scan identified 5 open TCP ports and 995 closed TCP ports.
+- MySQL was detected on port 3306.
+
+4. Security Notes
+
+An open port means that a service is listening for connections. It does not automatically mean that the service is vulnerable.
+
+Only services that are required should be running. Unnecessary services should be reviewed and secured.
+
+5. Conclusion
+
+This project provided practical experience with Nmap installation, basic network configuration checks, port scanning, and service detection.
+
+6. Evidence
+
+Screenshots and scan output are stored in the project's "03-Screenshots" and "02-SCAN-Results" folders.

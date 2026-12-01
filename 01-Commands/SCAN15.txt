@@ -1,0 +1,9 @@
+Scan 15: TCP SYN Scan
+
+Target: 192.168.149.134
+
+Command:
+nmap -sS -T4 -v 192.168.149.134
+
+Objective:
+To identify open TCP ports using a SYN scan

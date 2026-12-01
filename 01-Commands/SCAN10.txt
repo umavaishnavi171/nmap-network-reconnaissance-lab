@@ -1,0 +1,16 @@
+SCAN 10: SAVING NMAP OUTPUT IN DIFFERENT FORMATS
+
+Command:
+nmap -oA scan10-results 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To save Nmap scan results in three different
+formats.
+
+Output Formats:
+1. Normal Output (.nmap)
+2. XML Output (.xml)
+3. Grepable Output (.gnmap

@@ -1,0 +1,26 @@
+SCAN 2: TCP SYN SCAN
+
+Objective:
+To identify open TCP ports on my own computer.
+
+Tool Used:
+Nmap
+
+Command Used:
+nmap -sS 127.0.0.1
+
+Target:
+127.0.0.1 (Localhost)
+
+Scanning Technique:
+TCP SYN Scan (Half-Open Scan)
+
+Result:
+The TCP SYN scan was performed successfully.
+Open ports and their states were displayed by Nmap.
+(Refer to scan2-results.txt for actual findings.)
+
+Conclusion:
+This scan helped me understand how Nmap uses
+TCP SYN packets to identify open TCP ports
+without completing the full TCP handshake.

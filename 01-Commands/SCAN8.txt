@@ -1,0 +1,18 @@
+SCAN 8: AGGRESSIVE SCANNING
+
+Command:
+nmap -A 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To collect detailed information about the
+target computer using multiple Nmap detection
+features.
+
+Features:
+1. OS Detection
+2. Service and Version Detection
+3. Default NSE Script Scanning
+4. Traceroute

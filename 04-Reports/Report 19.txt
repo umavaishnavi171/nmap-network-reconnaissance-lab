@@ -1,0 +1,33 @@
+NMAP SCAN REPORT - SCAN 19
+
+Project: Project-01-Nmap
+Scan Type: TCP Xmas Scan
+Target IP: 192.168.149.134
+
+Objective:
+To examine TCP port responses using
+FIN, PSH and URG flags.
+
+Command:
+nmap -sX -T4 --top-ports 100 192.168.149.134
+
+Findings:
+Host Status: Up
+Open|Filtered Ports: 100
+Scanned Ports: 100
+
+Observation:
+All 100 scanned TCP ports were
+reported as open|filtered.
+No definitive port state could
+be established.
+
+Conclusion:
+The target did not provide sufficient
+responses to determine whether the
+ports were open or filtered.
+
+The result was similar to the FIN
+and NULL scans.
+
+Status: Completed

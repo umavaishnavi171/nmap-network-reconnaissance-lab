@@ -1,0 +1,13 @@
+SCAN 1- NMAP NETWORK RECONNAISSANCE LAB
+
+1. Check Nmap version
+nmap --version
+
+2. Check network configuration
+ipconfig
+
+3. Localhost service detection
+nmap -sV 127.0.0.1
+
+4. Save localhost scan results
+nmap -sV -oN localhost-service-scan.txt 127.0.0.1

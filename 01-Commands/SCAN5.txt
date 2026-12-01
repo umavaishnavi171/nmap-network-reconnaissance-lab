@@ -1,0 +1,11 @@
+SCAN 5: OPERATING SYSTEM DETECTION
+
+Command:
+nmap -O 127.0.0.1
+
+Target:
+127.0.0.1 (My own computer)
+
+Purpose:
+To identify or estimate the operating system
+of the target computer.

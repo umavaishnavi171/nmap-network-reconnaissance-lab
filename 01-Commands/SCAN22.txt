@@ -1,0 +1,10 @@
+Scan 22: Operating System Detection
+
+Target IP: 192.168.149.134
+
+Command:
+nmap -O -T4 192.168.149.134
+
+Objective:
+To identify the operating system
+running on the target machine.

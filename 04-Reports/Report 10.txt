@@ -1,0 +1,42 @@
+SCAN 10: SAVING OUTPUT IN DIFFERENT FORMATS
+
+Objective:
+To save Nmap scan results in different
+output formats for analysis and documentation.
+
+Tool Used:
+Nmap
+
+Command Used:
+nmap -oA scan10-results 127.0.0.1
+
+Target:
+127.0.0.1 (Localhost)
+
+Output Formats Generated:
+
+1. Normal Output:
+   scan10-results.nmap
+
+2. XML Output:
+   scan10-results.xml
+
+3. Grepable Output:
+   scan10-results.gnmap
+
+Result:
+Nmap successfully generated all three
+output files in the Scan Results folder.
+
+Conclusion:
+This practical helped me understand how
+to save Nmap scan results in multiple
+formats.
+
+Normal output is useful for reading,
+XML output is useful for structured data
+and integration with other tools, and
+Grepable output is useful for text processing.
+
+All three generated files are saved in
+the Scan Results folder.

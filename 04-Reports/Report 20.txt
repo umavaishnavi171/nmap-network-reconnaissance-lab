@@ -1,0 +1,35 @@
+NMAP SCAN REPORT - SCAN 20
+
+Project: Project-01-Nmap
+Scan Type: Specific Port Service Detection
+
+Target IP: 192.168.149.134
+Target Port: 5985/tcp
+
+Objective:
+To identify the service information
+and operating system details of a
+specific port.
+
+Command:
+nmap -sV -p 5985 -T4 192.168.149.134
+
+Findings:
+Port: 5985/tcp
+State: Open
+Service: HTTP
+Service Information: Microsoft HTTP
+Operating System: Microsoft Windows
+
+Observation:
+Nmap successfully identified an open
+HTTP service associated with Microsoft
+Windows on port 5985.
+
+Conclusion:
+The target machine is running a
+Microsoft Windows-related HTTP service
+on TCP port 5985, commonly associated
+with Windows Remote Management.
+
+Status: Completed

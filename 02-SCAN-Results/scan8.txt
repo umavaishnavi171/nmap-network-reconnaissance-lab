@@ -1,0 +1,40 @@
+# Nmap 7.99 scan initiated Mon Nov 30 22:30:02 2026 as: nmap -A -oN C:\\Users\\HP\\Documents\\cybersecurity-portfolio\\Project-01-Nmap\\02-SCAN-Results\\scan8.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00089s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE         VERSION
+135/tcp  open  msrpc           Microsoft Windows RPC
+445/tcp  open  microsoft-ds?
+903/tcp  open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+2179/tcp open  vmrdp?
+3306/tcp open  mysql           MySQL 8.0.46
+| mysql-info: 
+|   Protocol: 10
+|   Version: 8.0.46
+|   Thread ID: 22
+|   Capabilities flags: 65535
+|   Some Capabilities: SupportsCompression, DontAllowDatabaseTableColumn, Support41Auth, Speaks41ProtocolOld, SupportsTransactions, FoundRows, LongPassword, SupportsLoadDataLocal, ODBCClient, LongColumnFlag, IgnoreSigpipes, SwitchToSSLAfterHandshake, InteractiveClient, Speaks41ProtocolNew, IgnoreSpaceBeforeParenthesis, ConnectWithDatabase, SupportsMultipleResults, SupportsMultipleStatments, SupportsAuthPlugins
+|   Status: Autocommit
+|   Salt: \x0171:-6\x1C_t\.:nB[D9>\x18T
+|_  Auth Plugin Name: caching_sha2_password
+|_ssl-date: TLS randomness does not represent time
+| ssl-cert: Subject: commonName=MySQL_Server_8.0.46_Auto_Generated_Server_Certificate
+| Not valid before: 2026-07-17T06:25:45
+|_Not valid after:  2036-07-14T06:25:45
+Device type: general purpose
+Running: Microsoft Windows 11
+OS CPE: cpe:/o:microsoft:windows_11
+OS details: Microsoft Windows 11 24H2 - 25H2
+Network Distance: 0 hops
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-time: 
+|   date: 2026-11-30T17:00:32
+|_  start_date: N/A
+| smb2-security-mode: 
+|   3.1.1: 
+|_    Message signing enabled and required
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Nov 30 22:30:43 2026 -- 1 IP address (1 host up) scanned in 41.15 seconds

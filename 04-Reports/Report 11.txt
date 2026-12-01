@@ -1,0 +1,24 @@
+Scan 11 – Network Host Discovery
+
+Project: Nmap Network Reconnaissance Lab
+
+Tool: Nmap 7.99
+
+Target Network: 192.168.149.0/24
+
+Objective: Identify active hosts in the VMware Host-Only network.
+
+Command:
+"nmap -sn 192.168.149.0/24"
+
+Results:
+
+- Total IP addresses scanned: 256
+- Active hosts discovered: 3
+- Windows Server target: 192.168.149.134
+- Host adapter: 192.168.149.1
+- Other VMware component: 192.168.149.254
+
+Conclusion:
+
+Nmap successfully discovered three active hosts in the VMware Host-Only network. The Windows Server 2012 machine was identified at 192.168.149.134. This scan established the target for further network reconnaissance

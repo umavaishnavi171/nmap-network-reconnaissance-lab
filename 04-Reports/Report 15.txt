@@ -1,0 +1,31 @@
+NMAP SCAN REPORT - SCAN 15
+
+Project: Project-01-Nmap
+Scan Type: TCP SYN Scan
+Target IP: 192.168.149.134
+
+Objective:
+To identify open and filtered TCP ports.
+
+Findings:
+
+Open Port:
+5985/tcp
+
+Service:
+WSMAN
+
+Filtered Ports:
+999 TCP ports
+
+Observation:
+Nmap identified one open TCP port
+and 999 filtered TCP ports.
+
+Conclusion:
+The target system responded to the
+SYN scan on port 5985. The remaining
+filtered ports did not provide enough
+response to determine their state.
+
+Status: Completed

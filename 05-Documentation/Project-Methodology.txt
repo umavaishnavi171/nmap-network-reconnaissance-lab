@@ -1,0 +1,50 @@
+PROJECT METHODOLOGY
+
+1. Project Overview
+
+This project focuses on learning practical network reconnaissance and scanning using Nmap on Windows 11.
+
+A total of 25 Nmap scanning practicals were performed and documented.
+
+2. Environment Used
+
+- Operating System: Windows 11
+- Tool: Nmap
+- Interface: Command Prompt and Nmap GUI (Zenmap)
+- Documentation: Text files
+- Version Control: GitHub (planned project publication)
+
+3. Project Workflow
+
+The following steps were followed:
+
+1. Installed and configured Nmap.
+2. Learned basic Nmap commands.
+3. Performed network discovery scans.
+4. Practiced port scanning.
+5. Identified open ports and services.
+6. Performed service version detection.
+7. Practiced operating system detection.
+8. Performed traceroute scanning.
+9. Practiced NSE script scanning.
+10. Saved scan commands and outputs.
+11. Captured screenshots of practical work.
+12. Prepared individual scan reports.
+
+4. Project Organization
+
+- 01-Commands: Stores commands used in practicals.
+- 02-SCAN-Results: Stores scan outputs.
+- 03-Screenshots: Stores practical screenshots.
+- 04-Reports: Stores individual scan reports.
+- 05-Documentation: Stores project documentation.
+
+5. Safety and Authorization
+
+Scanning was intended for authorized learning and security assessment.
+
+Nmap should only be used against systems and networks for which permission has been obtained.
+
+6. Conclusion
+
+This project provided practical exposure to Nmap, network reconnaissance, port scanning, service identification, and basic security assessment workflows.
